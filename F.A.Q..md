@@ -1,4 +1,4 @@
-![Smartnest Logo](https://www.smartnest.cz/imgs/Logo-vector-big.png)
+![Smartnest Logo](https://www.smartnest.cz/imgs/Logo-vector-login.png)
 
 # Welcome to the Smartnest wiki!
 We hope you will find all the information you are looking for, here are some of the most asked questions:
