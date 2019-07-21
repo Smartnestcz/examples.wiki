@@ -16,4 +16,3 @@ Everyone is talking today about Smart Homes and Smart Houses, but we like to thi
 ## What is the price of Smartnest?
 Everyone can create an account for free, and each user will get 5 free devices on the Basic plan.
 After finishing the beta phase, Pro accounts will be available for only 4.99 USD/Month which allows each user to connect up to 100 devices. A Business plan will also be available for those who would like to use Smartnest commercially, in that case, the price will be customized to their needs.
-
