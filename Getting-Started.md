@@ -22,4 +22,3 @@ before you start, make sure you have what you need:
 6. Add Integrations: Follow the next guides about linking your Smartnest account with Alexa, Google, Siri and more.
 
 if you have an ESP device you can download the LED_Example to complete this tutorial. 
-Download our Blink example from Here.
