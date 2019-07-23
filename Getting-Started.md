@@ -15,7 +15,7 @@ before you start, make sure you have what you need:
 4. Configure your MQTT client with the following options:
 * Broker address: 3.122.209.170
 * Broker port: 1883.
-* Client ID: (Device ID copied in the step 3)
+* Client ID: (Device ID copied in step 3)
 * Username: (Username selected during registration)
 * Password: (Password selected during registration)
 5. Press the "Turn On" button on the website and check the message on your device. 
