@@ -14,5 +14,4 @@ A nest is a combination of twigs and leaves, is the place where birds sleep and 
 Everyone is talking today about Smart Homes and Smart Houses, but we like to think about them as Smart nests since it is you, the user who takes the time to go out there get component by component build something from your own and configure it.
 
 ## What is the price of Smartnest?
-Everyone can create an account for free, and each user will get 5 free devices on the Basic plan.
-After finishing the beta phase, Pro accounts will be available for only 4.99 USD/Month which allows each user to connect up to 100 devices. A Business plan will also be available for those who would like to use Smartnest commercially, in that case, the price will be customized to their needs.
+Everyone can create an account and start for free with a Basic plan if you have bigger requirements there are different plans for you to choose, you can visit the pricing page here: [Pricing](https://www.smartnest.cz/pricing)
