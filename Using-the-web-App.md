@@ -22,6 +22,8 @@ To remove a device from a group click on the view button and then click on the b
 
 All devices have an action button, which will turn them on or off by sending the respective command through MQTT see more in [MQTT giude](MQtt).
 
+by clicking the view button on the devices you can access to details like device Id, type and other options depending on the device type, you can also edit the name and type by clicking the pencil button.
+
 ## Managing groups
 
 it is possible to organize your devices in groups, these can be either rooms, or types, or home members, or anything you would like to use to organize them, to do that click on the Add group label at the end of the main view, Add a name and press Enter.
