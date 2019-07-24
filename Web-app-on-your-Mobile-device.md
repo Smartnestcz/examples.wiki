@@ -15,6 +15,6 @@ it is possible to add the web app to the home screen of iOs, Android and Windows
 * Tap "Add to Home Screen.
 
 ## Windows phone
-* Navigate to the website you want to pin using Internet explorer 
+* Navigate to the [web app](https://www.smartnest.cz/) using Internet explorer 
 * Pull up the app bar — for example, by right-clicking or swiping up from the bottom of your screen — and tap the star icon. 
 * Tap the pin icon, enter a name for the shortcut, and click Pin to Start.
